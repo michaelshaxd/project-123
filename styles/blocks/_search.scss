@@ -1,0 +1,67 @@
+.search{
+  padding: 40px;
+  border-radius: 10px;
+  background-color: var(--color-light-20);
+  display: flex;
+  column-gap: 24px;
+  align-items: start;
+
+  &__label{
+    @include flex-column;
+    row-gap: 8px;
+
+    @include hover{
+      cursor: pointer;
+    }
+
+    span{
+      color: #FDFDFD;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 150%; /* 21px */
+      padding-left: 8px;
+    }
+  }
+
+  &__select-wrapper{
+    position: relative;
+
+    &::after{
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      top: 16px;
+      right: 16px;
+      z-index: 100;
+      background: url("../../images/header/arrow-down.svg") center/contain no-repeat;
+    }
+  }
+
+  &__date-wrapper{
+    position: relative;
+
+    &::after{
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      top: 16px;
+      right: 16px;
+      z-index: 100;
+      pointer-events: none;
+      background: url("../../images/header/formkit_date.svg") center/contain no-repeat;
+    }
+  }
+
+  &__date{
+    &::-webkit-calendar-picker-indicator{
+      opacity: 0;
+    }
+  }
+  
+  &__button{
+    background-color: var(--color-light-alt);
+    color: var(--color-dark-green);
+  }
+}

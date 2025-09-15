@@ -1,0 +1,16 @@
+.input{
+  width: 238px;
+  height: 52px;
+  padding-inline: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 150%; /* 24px */
+  color: var(--color-light-alt);
+  background-color: transparent;
+  border-radius: 8px;
+  border: 1px solid var(--color-light-alt);
+
+  @include hover{
+    background-color: var(--color-light-20);
+  }
+}

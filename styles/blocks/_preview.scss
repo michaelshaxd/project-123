@@ -1,0 +1,25 @@
+.preview{
+  background: url("../../images/about/2.png") center/cover no-repeat;
+  width: 350px;
+  height: 400px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  @include tablet{
+    position: relative;
+  }
+
+  &__button{
+    @include square(50);
+    @include abs-center;
+    @include flex-center;
+    background-color: #FDFDFD99;
+    border-radius: 50px;
+    cursor: pointer;
+
+    @include hover{
+      background-color: var(--color-light);
+    }
+  }
+}

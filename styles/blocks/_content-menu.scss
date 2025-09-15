@@ -1,0 +1,45 @@
+.content-menu{
+  --menuHeight: clamp(300px, 33.9vw, 400px);
+  --menuOffsetBottom: clamp(70px, 7.63vw, 90px);
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(-1 * var(--menuHeight) + var(--menuOffsetBottom));
+  height: var(--menuHeight);
+  padding-block: 20px;
+  padding-inline: clamp(24px, 2.71vw, 32px);
+  background-color: var(--color-light-20);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+
+  &__title{
+    color: var(--color-light-alt);
+    line-height: 1.2;
+    @include fluid-text(18,24);
+
+    @include tablet{
+      margin-top: 4px;
+    }
+  }
+
+  &__description{
+    color: var(--color-light-alt);
+    font-size: 14px;
+    line-height: 1.28; /* 128.571% */
+  }
+
+  &__price{
+    color: var(--color-light-alt);
+    font-weight: 700;
+    line-height: 1.2; /* 120% */
+    padding: clamp(6px, 0.68vw, 8px) clamp(12px, 1.36vw, 16px);
+    background-color: var(--color-light-30);
+    border-radius: 4px;
+    display: inline-flex;
+
+    @include fluid-text(16,20);
+  }
+}

@@ -1,0 +1,39 @@
+.overlay{
+  background-color: var(--color-dark-green);
+  position: absolute;
+  padding-top: 50px;
+  padding-left: 16px;
+
+  width:100vw;
+  height: 100vh;
+  left: 101%;
+  top: 0;
+  z-index: 200;
+
+  &.overlay-active{
+    left: 0;
+  }
+
+  &__nav{
+    .nav__list{
+      @include flex-column;
+      align-items: start;
+      row-gap: 16px;
+    }
+
+    .nav__item{
+      display: flex;
+      transition: var(--transition);
+
+      @include hover{
+        text-decoration: underline;
+        text-decoration-color: var(--color-yellow);
+      }
+    }
+
+    .nav__link{
+      display: block;
+      padding-left: 15px;
+    }
+  }
+}

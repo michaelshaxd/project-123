@@ -1,0 +1,42 @@
+.about{
+  padding-inline: var(--section-padding-inline);
+  background-color: var(--color-light);
+  padding-block: var(--section-padding-block);
+
+  &__inner{
+    display: flex;
+    gap: 120px;
+
+    @include desktop{
+      gap: 40px;
+    }
+
+    @include tablet{
+      display: flex;
+      flex-direction: column-reverse;
+    }
+  }
+
+  &__description,
+  &__title{
+    margin-bottom: clamp(24px, 3.39vw, 40px);
+  }
+
+  &__video-wrapper{
+    background: url('../../images/about/1.jpg') 0 0 no-repeat;
+    position: relative;
+    height: 526px;
+    width: 100%;
+    max-width: 480px;
+
+    @include tablet{
+      background-image: none;
+      max-width: none;
+      height: 416px;
+    }
+  }
+
+  &__content{
+    max-width: 580px;
+  }
+}

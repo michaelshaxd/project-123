@@ -1,0 +1,39 @@
+.header{
+  background: url("../../images/header/bg.jpg") center/cover no-repeat;
+  padding-inline: var(--section-padding-inline);
+
+  &__logo-image{
+    @include tablet{
+      width: 84px;
+      height: 44px;
+    }
+  }
+
+  &__inner{
+    padding-block: 16px 82px;
+    @include flex-column;
+    justify-content: space-between;
+    min-height: 100vh;
+
+    @include tablet{
+      padding-block: 20px 50px;
+    }
+  }
+
+  &__promo{
+    display: flex;
+    justify-content: space-between;
+    column-gap: 50px;
+    align-items: center;
+  }
+
+  &__nav{
+    margin-left: auto;
+  }
+  
+  &__body{
+    @include flex-column;
+    align-items: start;
+    row-gap: clamp(32px, 3.39vw, 40px);
+  }
+}

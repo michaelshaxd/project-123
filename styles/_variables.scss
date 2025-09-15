@@ -1,0 +1,19 @@
+:root{
+  --color-light: #FFFFFF;
+  --color-light-alt: #FDFDFD;
+  --color-light-grey: #F3F5F4;
+  --color-light-20: rgba(255, 255, 255, 0.20);
+  --color-light-30: rgba(255, 255, 255, 0.30);
+  --color-dark-green: #1A3E3E;
+  --color-dark: #18121E;
+  --color-dark-alt: #000000;
+  --color-yellow: #F2BE22;
+
+  --section-padding-block: clamp(50px, 8.47vw, 100px);
+  --section-padding-top: clamp(50px, 6.78vw, 80px);
+  --section-padding-inline: 16px;
+
+  --transition: all 0.2s ease-in-out;
+
+  --container-width: 1180px;
+}

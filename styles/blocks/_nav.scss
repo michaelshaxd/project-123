@@ -1,0 +1,20 @@
+.nav{
+  &__list{
+    display: flex;
+    column-gap: 24px;
+    align-items: center;
+  }
+
+  &__item{
+    flex-shrink: 0;
+  }
+
+  &__link{
+    color: #FDFDFD;
+    font-weight: 600;
+
+    @include hover{
+      color: var(--color-yellow);
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.directions{
+  padding-inline: var(--section-padding-inline);
+  padding-top: var(--section-padding-top);
+  padding-bottom: var(--section-padding-block);
+
+  &__title,
+  &__content{
+    margin-bottom: clamp(32px, 4.24vw, 50px);
+  }
+
+
+}

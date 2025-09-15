@@ -1,0 +1,67 @@
+.programs{
+  padding-inline: var(--section-padding-inline);
+  background-color: var(--color-light-grey);
+  padding-top: var(--section-padding-top);
+  padding-bottom: var(--section-padding-block);
+
+  &__inner{
+    display: flex;
+    align-items: center;
+    column-gap: 90px;
+
+    @include desktop{
+      column-gap: 40px;
+    }
+  }
+
+  &__body{
+    @include flex-column;
+    max-width: 580px;
+  }
+
+  &__title,
+  &__description,
+  &__qualities{
+    margin-bottom: clamp(32px, 3.39vw, 40px);
+  }
+
+  &__qualities{
+    @include flex-column;
+    row-gap: clamp(32px, 3.39vw, 40px);
+  }
+
+  &__quality{
+    display: flex;
+    column-gap: 16px;
+    align-items: start;
+
+    &-icon{
+      margin-top: 7px;
+      @include square(50);
+    }
+
+    &-body{
+      @include flex-column;
+      row-gap: 4px;
+    }
+
+    &-description{
+      font-size: 14px;
+    }
+  }
+
+  &__button{
+    align-self: start;
+
+    @include tablet{
+      align-self: center;
+    }
+  }
+
+  &__images{
+    width: 510px;
+    height: 510px;
+
+    background: url("../../images/programs/group.png") center/cover no-repeat;
+  }
+}

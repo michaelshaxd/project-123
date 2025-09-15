@@ -1,0 +1,8 @@
+.registration{
+  &__inner{
+    display: flex;
+    justify-content: center;
+    column-gap: var(--section-padding-top);
+    padding-block: var(--section-padding-top);
+  }
+}

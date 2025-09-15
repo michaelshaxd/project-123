@@ -1,0 +1,18 @@
+.video-overlay{
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: #1A3E3E7F;
+  z-index: 200;
+
+  &.video-overlay-active{
+    display: block;
+  }
+
+  &__video{
+    @include abs-center;
+  }
+}

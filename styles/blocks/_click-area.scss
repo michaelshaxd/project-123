@@ -1,0 +1,13 @@
+.click-area{
+  position: relative;
+
+  &::before{
+    @include abs-center;
+    content: '';
+    display: block;
+    min-width: 44px;
+    min-height: 44px;
+    width: 100%;
+    height: 100%;
+  }
+}

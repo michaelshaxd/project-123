@@ -1,0 +1,18 @@
+.arrow-link{
+  position: relative;
+
+  &::before{
+    content: url("../../images/header/icon.svg");
+    position: absolute;
+    top: 50%;
+    left: 3px;
+    transform: translateY(-50%);
+    z-index: -100;
+  }
+
+  @include hover{
+    &::before{
+      content: url("../../images/header/icon hover.svg");
+    }
+  }
+}

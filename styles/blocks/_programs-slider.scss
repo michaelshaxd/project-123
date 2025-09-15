@@ -1,0 +1,59 @@
+.programs-slider{
+  display: flex;
+  column-gap: 20px;
+  align-items: center;
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+
+  &__item{
+    position: relative;
+    scroll-snap-align: start;
+    min-width: clamp(285px, 32.2vw, 380px);
+    height: clamp(400px, 42.37vw, 500px);
+    background: center/cover no-repeat;
+    border-radius: 32px;
+    overflow-y: hidden;
+
+    @include hover{
+      .content-menu{
+        bottom: 0;
+        transition-duration: 0.4s;
+      }
+    }
+
+    &:first-child{
+      background-image: url('../../images/programs-slider/1.png')
+    }
+
+    &:nth-child(2){
+      background-image: url('../../images/programs-slider/2.png')
+    }
+
+    &:last-child{
+      background-image: url('../../images/programs-slider/3.png')
+    }
+  }
+
+  &__rating{
+    @include flex-center;
+    column-gap: 4px;
+    width: 65px;
+    height: 32px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    background-color: #FDFDFD66;
+    position: absolute;
+    right: 0;
+    top: clamp(36px, 4.24vw, 50px);
+
+    span{
+      color: var(--color-dark-green);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.28; /* 128.571% */
+    }
+  }
+
+}
